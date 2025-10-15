@@ -4,31 +4,69 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Conditions d'utilisation - WalletWise</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2ecc71;
+            --text-color: #2c3e50;
+            --light-text: #7f8c8d;
+            --background: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-radius: 12px;
+            --box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        
         body {
             font-family: 'Segoe UI', Arial, sans-serif;
             line-height: 1.8;
-            max-width: 800px;
+            max-width: 900px;
             margin: 0 auto;
             padding: 25px;
-            color: #2c3e50;
-            background-color: #f8f9fa;
+            color: var(--text-color);
+            background-color: var(--background);
+            font-size: 16px;
         }
+        
         .container {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
         }
+
+        .language-selector {
+            display: block;
+            margin-bottom: 20px;
+            text-align: right;
+        }
+
+        .lang-select {
+            padding: 8px 12px;
+            border: 1px solid #d1e7ff;
+            border-radius: 8px;
+            background: white;
+            color: var(--text-color);
+            font-size: 0.95em;
+            cursor: pointer;
+            transition: border-color 0.2s ease;
+        }
+
+        .lang-select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+        
         h1 {
-            color: #2c3e50;
+            color: var(--text-color);
             text-align: center;
-            margin-bottom: 30px;
+            margin: 0 0 30px 0;
             font-weight: 700;
             font-size: 2.2em;
             position: relative;
-            padding-bottom: 15px;
+            padding-bottom: 20px;
         }
+        
         h1:after {
             content: '';
             position: absolute;
@@ -37,16 +75,19 @@
             transform: translateX(-50%);
             width: 80px;
             height: 4px;
-            background: linear-gradient(90deg, #3498db, #2ecc71);
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
             border-radius: 2px;
         }
+        
         h2 {
-            color: #2c3e50;
-            margin: 35px 0 15px;
+            color: var(--text-color);
+            margin: 40px 0 20px 0;
             font-weight: 600;
             position: relative;
             padding-left: 15px;
+            font-size: 1.5em;
         }
+        
         h2:before {
             content: '';
             position: absolute;
@@ -54,442 +95,175 @@
             top: 0;
             height: 100%;
             width: 5px;
-            background: #3498db;
+            background: var(--primary-color);
             border-radius: 3px;
         }
+        
         p, li {
             color: #555;
             margin-bottom: 15px;
             font-size: 1.05em;
+            line-height: 1.7;
         }
+        
         .highlight {
-            background-color: #f8f9fa;
-            border-left: 4px solid #3498db;
-            padding: 15px 20px;
-            margin: 20px 0;
-            border-radius: 0 4px 4px 0;
+            background-color: rgba(52, 152, 219, 0.08);
+            border-left: 4px solid var(--primary-color);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
         }
+        
         .last-updated {
             text-align: right;
             font-style: italic;
-            color: #7f8c8d;
+            color: var(--light-text);
             margin: -15px 0 30px;
             font-size: 0.9em;
         }
-        .language-selector {
-            text-align: center;
-            margin-bottom: 20px;
+        
+        .intro {
+            background-color: #f0f8ff;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+            border: 1px solid #d1e7ff;
         }
-        .language-selector button {
-            background-color: #3498db;
-            color: white;
-            border: none;
-            padding: 8px 15px;
-            margin: 0 5px;
-            border-radius: 4px;
-            cursor: pointer;
-            transition: background-color 0.3s;
+        
+        .contact-box {
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+            border-left: 4px solid var(--primary-color);
         }
-        .language-selector button:hover {
-            background-color: #2980b9;
+        
+        .contact-box p {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
         }
-        .language-selector button.active {
-            background-color: #2c3e50;
+        
+        .contact-box i {
+            color: var(--primary-color);
+            width: 20px;
         }
+        
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        
+        a:hover {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+        
+        ul {
+            margin: 1rem 0 1.5rem 1.5rem;
+            list-style: none;
+        }
+        
+        ul li {
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        ul li:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.6rem;
+            width: 6px;
+            height: 6px;
+            background: var(--primary-color);
+            border-radius: 50%;
+        }
+        
         @media (max-width: 768px) {
             body {
                 padding: 15px;
+                font-size: 15px;
             }
+            
             .container {
-                padding: 20px 15px;
+                padding: 25px 20px;
             }
+            
             h1 {
                 font-size: 1.8em;
+                padding-bottom: 15px;
             }
-            .language-selector button {
-                display: block;
-                width: 100%;
-                margin: 5px 0;
+            
+            h2 {
+                font-size: 1.4em;
+                margin: 35px 0 15px 0;
+            }
+        }
+        
+        @media print {
+            body {
+                background: white;
+                color: black;
+                padding: 0;
+                font-size: 12pt;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 0;
+            }
+            
+            .language-selector {
+                display: none;
+            }
+            
+            .no-print {
+                display: none;
+            }
+        }
+        
+        .fade-transition {
+            animation: fadeIn 0.4s ease;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
             }
         }
     </style>
 </head>
 <body>
-    <div class="language-selector">
-        <button id="kirundiBtn" onclick="changeLanguage('kirundi')">Kirundi</button>
-        <button id="frenchBtn" onclick="changeLanguage('french')" class="active">Français</button>
-        <button id="englishBtn" onclick="changeLanguage('english')">English</button>
-        <button id="spanishBtn" onclick="changeLanguage('spanish')">Español</button>
-    </div>
-    
     <div class="container">
-    <h1 id="title">Conditions d'utilisation de WalletWise</h1>
-    <div class="last-updated" id="last-updated">Dernière mise à jour : 15 octobre 2025</div>
-    
-    <div class="highlight">
-        <p id="welcome">Bienvenue sur WalletWise, votre application de gestion financière personnelle. En utilisant nos services, vous acceptez ces conditions d'utilisation. Veuillez les lire attentivement.</p>
+        <div class="language-selector no-print">
+            <select class="lang-select" onchange="changeLanguage(this.value)">
+                <option value="rn">Kirundi</option>
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+                <option value="es">Español</option>
+            </select>
+        </div>
+        <div id="content">
+            <!-- Le contenu sera inséré ici par JavaScript -->
+        </div>
     </div>
 
-    <h2 id="section1">1. Acceptation des conditions</h2>
-    <p id="acceptance">En utilisant l'application WalletWise, vous acceptez les présentes conditions d'utilisation. Si vous n'êtes pas d'accord avec ces conditions, veuillez ne pas utiliser notre application.</p>
+    <footer style="text-align: center; margin: 40px 0 20px; color: var(--light-text); font-size: 0.9em;">
+        <p>© 2025 WalletWise. Tous droits réservés.</p>
+        <p>
+            <a href="conditions_utilisation.html" style="color: var(--primary-color); margin: 0 10px;">Conditions d'utilisation</a> | 
+            <a href="politique_confidentialite.html" style="color: var(--primary-color); margin: 0 10px;">Politique de confidentialité</a>
+        </p>
+    </footer>
 
-    <h2 id="section2">2. Description du service</h2>
-    <p id="description">WalletWise est une application complète de gestion financière personnelle qui vous permet de :</p>
-    <ul>
-        <li id="feature1">Suivre vos dépenses et revenus en temps réel</li>
-        <li id="feature2">Créer et gérer des budgets personnalisés</li>
-        <li id="feature3">Analyser vos habitudes de consommation grâce à des graphiques détaillés</li>
-        <li id="feature4">Recevoir des conseils personnalisés pour optimiser vos finances</li>
-        <li id="feature5">Définir des objectifs d'épargne et suivre votre progression</li>
-        <li id="feature6">Catégoriser vos transactions pour une meilleure compréhension de vos dépenses</li>
-    </ul>
-
-    <h2 id="section3">3. Compte utilisateur</h2>
-    <p id="account">Pour accéder aux fonctionnalités complètes de WalletWise, vous devez créer un compte. En créant un compte, vous acceptez de :</p>
-    <ul>
-        <li id="account1">Fournir des informations exactes et à jour</li>
-        <li id="account2">Maintenir la confidentialité de vos identifiants de connexion</li>
-        <li id="account3">Être responsable de toutes les activités effectuées depuis votre compte</li>
-        <li id="account4">Nous informer immédiatement de toute utilisation non autorisée de votre compte</li>
-    </ul>
-    <div class="highlight">
-        <p id="security">Pour des raisons de sécurité, nous vous recommandons d'utiliser un mot de passe fort et de ne jamais le partager avec des tiers.</p>
-    </div>
-
-    <h2 id="section4">4. Données financières et confidentialité</h2>
-    <p id="privacy">En utilisant WalletWise, vous nous autorisez à traiter vos données conformément à notre Politique de confidentialité. Cela inclut :</p>
-    <ul>
-        <li id="privacy1">Le stockage sécurisé de vos données financières</li>
-        <li id="privacy2">L'utilisation de vos données pour fournir et améliorer nos services</li>
-        <li id="privacy3">La possibilité d'exporter vos données à tout moment</li>
-        <li id="privacy4">Des mesures de sécurité avancées pour protéger vos informations</li>
-    </ul>
-    <div class="highlight">
-        <p id="privacy-note">Nous ne vendons jamais vos données personnelles ou financières à des tiers. Pour en savoir plus, consultez notre <a href="politique_confidentialite.html" style="color: #3498db; text-decoration: none; font-weight: 500;">Politique de confidentialité</a>.</p>
-    </div>
-
-    <h2 id="section5">5. Utilisation autorisée et restrictions</h2>
-    <p id="usage">En utilisant WalletWise, vous vous engagez à :</p>
-    <ul>
-        <li id="usage1">Utiliser l'application uniquement à des fins légales et conformément à ces conditions</li>
-        <li id="usage2">Ne pas tenter d'accéder à des comptes ou des systèmes sans autorisation</li>
-        <li id="usage3">Ne pas utiliser l'application pour des activités frauduleuses ou illégales</li>
-        <li id="usage4">Ne pas tenter d'endommager, désactiver ou surcharger nos services</li>
-        <li id="usage5">Ne pas extraire ou collecter des données de l'application à des fins commerciales</li>
-    </ul>
-    <div class="highlight">
-        <p id="suspension">Nous nous réservons le droit de suspendre ou de résilier votre compte en cas de violation de ces conditions d'utilisation.</p>
-    </div>
-
-    <h2 id="section6">6. Propriété intellectuelle et licence</h2>
-    <p id="intellectual">Tous les droits de propriété intellectuelle liés à WalletWise, y compris mais sans s'y limiter :</p>
-    <ul>
-        <li id="intellectual1">Le code source et les algorithmes</li>
-        <li id="intellectual2">Les interfaces utilisateur et graphismes</li>
-        <li id="intellectual3">Les marques et logos</li>
-        <li id="intellectual4">Le contenu et la documentation</li>
-    </ul>
-    <p id="license">sont la propriété exclusive de WalletWise ou de ses concédants de licence. Nous vous accordons une licence limitée, non exclusive et révocable pour utiliser l'application conformément à ces conditions.</p>
-
-    <h2 id="section7">7. Limitation de responsabilité</h2>
-    <p id="liability1">WalletWise est fourni "tel quel" et "selon disponibilité". Dans toute la mesure permise par la loi, nous déclinons toute garantie, expresse ou implicite, y compris mais sans s'y limiter, les garanties implicites de qualité marchande, d'adéquation à un usage particulier et de non-contrefaçon.</p>
-    
-    <p id="liability2">Nous ne garantissons pas que :</p>
-    <ul>
-        <li id="liability3">L'application répondra à tous vos besoins</li>
-        <li id="liability4">L'utilisation de l'application sera ininterrompue, opportune, sécurisée ou exempte d'erreurs</li>
-        <li id="liability5">Les résultats obtenus de l'utilisation de l'application seront exacts ou fiables</li>
-    </ul>
-    
-    <div class="highlight">
-        <p id="advice">WalletWise est un outil de gestion financière et ne constitue pas un conseil financier personnalisé. Nous vous recommandons de consulter un conseiller financier qualifié pour des conseils personnalisés.</p>
-    </div>
-
-    <h2 id="section8">8. Modifications des conditions</h2>
-    <p id="changes1">Nous pouvons mettre à jour ces conditions d'utilisation de temps à autre. Nous vous informerons des modifications majeures par le biais d'une notification dans l'application ou par courriel. En continuant à utiliser WalletWise après ces modifications, vous acceptez d'être lié par les conditions mises à jour.</p>
-    
-    <p id="changes2">Nous vous encourageons à consulter régulièrement cette page pour prendre connaissance des éventuelles modifications. La date de la dernière mise à jour est indiquée en haut de ce document.</p>
-
-    <h2 id="section9">9. Loi applicable et règlement des litiges</h2>
-    <p id="law1">Les présentes conditions sont régies par les lois françaises. Tout litige en relation avec ces conditions d'utilisation sera soumis à la compétence exclusive des tribunaux français.</p>
-    
-    <p id="law2">En cas de litige, les parties s'engagent à chercher une solution amiable avant toute action en justice. Si un litige n'est pas résolu à l'amiable, il sera soumis aux tribunaux compétents de Paris, France.</p>
-    
-    <p id="law3">Si une disposition des présentes conditions est jugée invalide ou inapplicable, cette disposition sera limitée ou supprimée dans la mesure minimale requise, et les dispositions restantes resteront pleinement en vigueur.</p>
-
-    <h2 id="section10">10. Nous contacter</h2>
-    <p id="contact">Pour toute question ou préoccupation concernant ces conditions d'utilisation, n'hésitez pas à nous contacter :</p>
-    
-    <div style="background-color: #f8f9fa; padding: 15px; border-radius: 8px; margin: 15px 0;">
-        <p><strong id="email-label">Email :</strong> <a href="mailto:contact@walletwise.com" style="color: #3498db; text-decoration: none;">contact@walletwise.com</a></p>
-        <p><strong id="address-label">Adresse :</strong> <span id="address">123 Rue de la Finance, 75000 Paris, France</span></p>
-        <p><strong id="hours-label">Heures d'ouverture :</strong> <span id="hours">Du lundi au vendredi, de 9h à 18h (heure de Paris)</span></p>
-    </div>
-    
-    <p id="response">Nous nous engageons à répondre à toutes les demandes dans un délai de 48 heures ouvrables.</p>
-    </div>
-
-    <script>
-        // Dictionnaire de traductions
-        const translations = {
-            kirundi: {
-                title: "Amakuru y'ukoresha WalletWise",
-                "last-updated": "Amakuru yanyuma yahinduwe : 15 Gitugutu 2025",
-                welcome: "Murakaza neza kuri WalletWise, porogaramu yanyu yo gucunga imitungo. Mugukoresha serivisi zacu, mwemera aya makuru y'ukoresha. Nyamuneka musome neza.",
-                acceptance: "Mugukoresha porogaramu ya WalletWise, mwemera aya makuru y'ukoresha. Niba mwemera aya makuru, nyamuneka mutayikoresha porogaramu yacu.",
-                description: "WalletWise ni porogaramu yuzuye yo gucunga imitungo ikubwira:",
-                feature1: "Gukurikira amafaranga yakoreshejwe n'ayo yinjiranye mubihe nyabwo",
-                feature2: "Gushiraho no gucunga budjeti zihariye",
-                feature3: "Gusuzuma imyitwarire yawe yo gukoresha amafaranga hakoreshejwe amashusho yuzuye",
-                feature4: "Guhabwa inama zihariye zo kungurura imitungo yawe",
-                feature5: "Gushiraho intego zo kubika amafaranga no gukurikira iterambere ryawe",
-                feature6: "Gutandukanya ibikorwa byawe kugirango wumve neza amafaranga yakoreshejwe",
-                account: "Kugirango mubashe kugerageza ibikorwa byose bya WalletWise, mugomba gukora konti. Mugukora konti, mwemera:",
-                account1: "Kutanga amakuru y'ukuri kandi ahagije",
-                account2: "Kugumana ibanga ry'amakuru yawe yo kwinjira",
-                account3: "Kuba wariko ufata inshingano z'ibikorwa byose bikozwe mu gihe ukoresheje konti yawe",
-                account4: "Kudusobanurira byihuse iyo habonetse gukoresha konti yawe n'abandi batabikwiye",
-                security: "Ku bw'umutekano, dukuyobora gukoresha ijambo ry'ibanga ry'imbaraga kandi ntimuzigere mubigabana n'abandi.",
-                privacy: "Mugukoresha WalletWise, mutuha uburenganzira bwo gucunga amakuru yawe bijanye n'amategeko yacu y'ibanga. Ibi birimo:",
-                privacy1: "Kubika amakuru yawe y'imitungo mu buryo bwizewe",
-                privacy2: "Gukoresha amakuru yawe kugirango tuhe serivisi kandi tuyungurure",
-                privacy3: "Uburyo bwo kohereza amakuru yawe igihe icyo ari cyo cyose",
-                privacy4: "Ingamba z'umutekano zishya zo kurinda amakuru yawe",
-                "privacy-note": "Ntiducururiza amakuru yawe yihariye cyangwa ay'imitungo ku bandi. Kugirango mumenye byinshi, murebe <a href='politique_confidentialite.html' style='color: #3498db; text-decoration: none; font-weight: 500;'>Politique yacu y'ibanga</a>.",
-                usage: "Mugukoresha WalletWise, mwiyemeza:",
-                usage1: "Gukoresha porogaramu gusa mu bikorwa byemewe kandi bijyanye n'aya makuru",
-                usage2: "Kutagerageza kwinjira mu konti cyangwa sisitemu utabikwiye",
-                usage3: "Kutakoresha porogaramu mu bikorwa by'ubushyamare cyangwa bitemewe",
-                usage4: "Kutagerageza gucengeza, guhagarika cyangwa gusaza serivisi zacu",
-                usage5: "Kutakuramo cyangwa gutora amakuru mu porogaramu mu bikorwa by'ubucuruzi",
-                suspension: "Dufite uburenganzira bwo guhagarika cyangwa gusiba konti yawe iyo mwaba mwarimo mwibutse aya makuru y'ukoresha.",
-                intellectual: "Uburenganzira bwose bwikoranabuhanga bujyanye na WalletWise, harimo ariko ntabwo aribyo byose:",
-                intellectual1: "Kode y'ibanze n'algorithm",
-                intellectual2: "Interfaces z'akoresha na graphisme",
-                intellectual3: "Ikirango na logo",
-                intellectual4: "Ibirimo n'ibikubiye",
-                license: "Ni ubwoko bwa WalletWise gusa cyangwa abo yahawe uburenganzira. Tuguha uburenganzira buke, budasanzwe kandi bushobora guhagarikwa bwo gukoresha porogaramu bijyanye n'aya makuru.",
-                liability1: "WalletWise yatanzwe 'nkuko ariyo' kandi 'nkuko iboneka'. Muburyo bwose bushyizweho n'amategeko, duhakana garanti yose, ivugwa cyangwa itavugwa, harimo ariko ntabwo aribyo byose, garanti zitavugwa z'ubwiza bucuruzwa, z'ukwiriye k'ikoreshwa ritandukanye no kutaba.",
-                liability2: "Ntidushimira ko:",
-                liability3: "Porogaramu izakwiriye ibyifuzo byawe byose",
-                liability4: "Gukoresha porogaramu bizaba bidatabarika, bihuta, bizewe cyangwa bidafite amakosa",
-                liability5: "Ibyakozwe mugukoresha porogaramu bizaba by'ukuri cyangwa bizewe",
-                advice: "WalletWise ni igikoresho cyo gucunga imitungo kandi ntabwo ari inama y'imitungo yihariye. Dukuyobora gusaba inama ku mugenzi w'imitungi wemewe kugirango ubone inama zihariye.",
-                changes1: "Dushobora kuvugurura aya makuru y'ukoresha mugihe. Tuzabamenyesha amahinduruke makuru hakoreshejwa amakuru mu porogaramu cyangwa kuri email. Mugukomeza gukoresha WalletWise nyuma y'aya mahinduruko, mwemera gukurikizwa n'amakuru yahinduwe.",
-                changes2: "Dukuyobora gusuzuma urupapuro rwa buri gihe kugirango mumenye amahinduruko yashobora kuba. Itariki y'amakuru yanyuma yahinduwe iracyerekana hejuru y'iyi nyandiko.",
-                law1: "Aya makuru akurikiza amategeko y'u Bufaransa. Urukurikirane rwose ruhuye n'aya makuru y'ukoresha ruzasuzumwa n'inama y'ubucamanza y'u Bufaransa gusa.",
-                law2: "Iyo habaye urukiranwe, abafatanyabikorwa basabye gushaka uburyo bwo kwishyira hamble mbere y'uko bajya mu rukiko. Iyo urukiranwe rutakemuka mu buryo bwo kwishyira hamble, ruzasuzumwa n'inama z'ubucamanza z'u Bufaransa, Paris.",
-                law3: "Iyo itegeko ry'aya makuru ryabonetse ridakwiye cyangwa ridakoreshwa, iryo tegeko rizagabanijwe cyangwa rikurutwe muburyo buke gushoboka, kandi amategeko asigaye arakomeza gukora neza.",
-                contact: "Kubaza ikibazo cyose cyangwa impungenge zihuye n'aya makuru y'ukoresha, ntimuhaze kutudondora:",
-                "email-label": "Email :",
-                "address-label": "Aderesi :",
-                address: "123 Rue de la Finance, 75000 Paris, Ubufaransa",
-                "hours-label": "Ibihe by'akazi :",
-                hours: "Kuwa mbere kugeza kuwa gatanu, saa 9:00 kugeza saa 18:00 (isaha ya Paris)",
-                response: "Twiyemeje gusubiza ibisabwa byose m'igihe cy'amasaha 48 y'akazi."
-            },
-            french: {
-                title: "Conditions d'utilisation de WalletWise",
-                "last-updated": "Dernière mise à jour : 15 octobre 2025",
-                welcome: "Bienvenue sur WalletWise, votre application de gestion financière personnelle. En utilisant nos services, vous acceptez ces conditions d'utilisation. Veuillez les lire attentivement.",
-                acceptance: "En utilisant l'application WalletWise, vous acceptez les présentes conditions d'utilisation. Si vous n'êtes pas d'accord avec ces conditions, veuillez ne pas utiliser notre application.",
-                description: "WalletWise est une application complète de gestion financière personnelle qui vous permet de :",
-                feature1: "Suivre vos dépenses et revenus en temps réel",
-                feature2: "Créer et gérer des budgets personnalisés",
-                feature3: "Analyser vos habitudes de consommation grâce à des graphiques détaillés",
-                feature4: "Recevoir des conseils personnalisés pour optimiser vos finances",
-                feature5: "Définir des objectifs d'épargne et suivre votre progression",
-                feature6: "Catégoriser vos transactions pour une meilleure compréhension de vos dépenses",
-                account: "Pour accéder aux fonctionnalités complètes de WalletWise, vous devez créer un compte. En créant un compte, vous acceptez de :",
-                account1: "Fournir des informations exactes et à jour",
-                account2: "Maintenir la confidentialité de vos identifiants de connexion",
-                account3: "Être responsable de toutes les activités effectuées depuis votre compte",
-                account4: "Nous informer immédiatement de toute utilisation non autorisée de votre compte",
-                security: "Pour des raisons de sécurité, nous vous recommandons d'utiliser un mot de passe fort et de ne jamais le partager avec des tiers.",
-                privacy: "En utilisant WalletWise, vous nous autorisez à traiter vos données conformément à notre Politique de confidentialité. Cela inclut :",
-                privacy1: "Le stockage sécurisé de vos données financières",
-                privacy2: "L'utilisation de vos données pour fournir et améliorer nos services",
-                privacy3: "La possibilité d'exporter vos données à tout moment",
-                privacy4: "Des mesures de sécurité avancées pour protéger vos informations",
-                "privacy-note": "Nous ne vendons jamais vos données personnelles ou financières à des tiers. Pour en savoir plus, consultez notre <a href='politique_confidentialite.html' style='color: #3498db; text-decoration: none; font-weight: 500;'>Politique de confidentialité</a>.",
-                usage: "En utilisant WalletWise, vous vous engagez à :",
-                usage1: "Utiliser l'application uniquement à des fins légales et conformément à ces conditions",
-                usage2: "Ne pas tenter d'accéder à des comptes ou des systèmes sans autorisation",
-                usage3: "Ne pas utiliser l'application pour des activités frauduleuses ou illégales",
-                usage4: "Ne pas tenter d'endommager, désactiver ou surcharger nos services",
-                usage5: "Ne pas extraire ou collecter des données de l'application à des fins commerciales",
-                suspension: "Nous nous réservons le droit de suspendre ou de résilier votre compte en cas de violation de ces conditions d'utilisation.",
-                intellectual: "Tous les droits de propriété intellectuelle liés à WalletWise, y compris mais sans s'y limiter :",
-                intellectual1: "Le code source et les algorithmes",
-                intellectual2: "Les interfaces utilisateur et graphismes",
-                intellectual3: "Les marques et logos",
-                intellectual4: "Le contenu et la documentation",
-                license: "sont la propriété exclusive de WalletWise ou de ses concédants de licence. Nous vous accordons une licence limitée, non exclusive et révocable pour utiliser l'application conformément à ces conditions.",
-                liability1: "WalletWise est fourni \"tel quel\" et \"selon disponibilité\". Dans toute la mesure permise par la loi, nous déclinons toute garantie, expresse ou implicite, y compris mais sans s'y limiter, les garanties implicites de qualité marchande, d'adéquation à un usage particulier et de non-contrefaçon.",
-                liability2: "Nous ne garantissons pas que :",
-                liability3: "L'application répondra à tous vos besoins",
-                liability4: "L'utilisation de l'application sera ininterrompue, opportune, sécurisée ou exempte d'erreurs",
-                liability5: "Les résultats obtenus de l'utilisation de l'application seront exacts ou fiables",
-                advice: "WalletWise est un outil de gestion financière et ne constitue pas un conseil financier personnalisé. Nous vous recommandons de consulter un conseiller financier qualifié pour des conseils personnalisés.",
-                changes1: "Nous pouvons mettre à jour ces conditions d'utilisation de temps à autre. Nous vous informerons des modifications majeures par le biais d'une notification dans l'application ou par courriel. En continuant à utiliser WalletWise après ces modifications, vous acceptez d'être lié par les conditions mises à jour.",
-                changes2: "Nous vous encourageons à consulter régulièrement cette page pour prendre connaissance des éventuelles modifications. La date de la dernière mise à jour est indiquée en haut de ce document.",
-                law1: "Les présentes conditions sont régies par les lois françaises. Tout litige en relation avec ces conditions d'utilisation sera soumis à la compétence exclusive des tribunaux français.",
-                law2: "En cas de litige, les parties s'engagent à chercher une solution amiable avant toute action en justice. Si un litige n'est pas résolu à l'amiable, il sera soumis aux tribunaux compétents de Paris, France.",
-                law3: "Si une disposition des présentes conditions est jugée invalide ou inapplicable, cette disposition sera limitée ou supprimée dans la mesure minimale requise, et les dispositions restantes resteront pleinement en vigueur.",
-                contact: "Pour toute question ou préoccupation concernant ces conditions d'utilisation, n'hésitez pas à nous contacter :",
-                "email-label": "Email :",
-                "address-label": "Adresse :",
-                address: "123 Rue de la Finance, 75000 Paris, France",
-                "hours-label": "Heures d'ouverture :",
-                hours: "Du lundi au vendredi, de 9h à 18h (heure de Paris)",
-                response: "Nous nous engageons à répondre à toutes les demandes dans un délai de 48 heures ouvrables."
-            },
-            english: {
-                title: "WalletWise Terms of Use",
-                "last-updated": "Last updated: October 15, 2025",
-                welcome: "Welcome to WalletWise, your personal financial management application. By using our services, you accept these terms of use. Please read them carefully.",
-                acceptance: "By using the WalletWise application, you accept these terms of use. If you do not agree with these terms, please do not use our application.",
-                description: "WalletWise is a comprehensive personal financial management application that allows you to:",
-                feature1: "Track your expenses and income in real time",
-                feature2: "Create and manage personalized budgets",
-                feature3: "Analyze your spending habits through detailed charts",
-                feature4: "Receive personalized advice to optimize your finances",
-                feature5: "Set savings goals and track your progress",
-                feature6: "Categorize your transactions for better understanding of your expenses",
-                account: "To access the full features of WalletWise, you must create an account. By creating an account, you agree to:",
-                account1: "Provide accurate and up-to-date information",
-                account2: "Maintain the confidentiality of your login credentials",
-                account3: "Be responsible for all activities conducted from your account",
-                account4: "Notify us immediately of any unauthorized use of your account",
-                security: "For security reasons, we recommend using a strong password and never sharing it with third parties.",
-                privacy: "By using WalletWise, you authorize us to process your data in accordance with our Privacy Policy. This includes:",
-                privacy1: "Secure storage of your financial data",
-                privacy2: "Using your data to provide and improve our services",
-                privacy3: "The ability to export your data at any time",
-                privacy4: "Advanced security measures to protect your information",
-                "privacy-note": "We never sell your personal or financial data to third parties. To learn more, consult our <a href='politique_confidentialite.html' style='color: #3498db; text-decoration: none; font-weight: 500;'>Privacy Policy</a>.",
-                usage: "By using WalletWise, you commit to:",
-                usage1: "Use the application only for legal purposes and in accordance with these terms",
-                usage2: "Not attempt to access accounts or systems without authorization",
-                usage3: "Not use the application for fraudulent or illegal activities",
-                usage4: "Not attempt to damage, disable, or overload our services",
-                usage5: "Not extract or collect data from the application for commercial purposes",
-                suspension: "We reserve the right to suspend or terminate your account in case of violation of these terms of use.",
-                intellectual: "All intellectual property rights related to WalletWise, including but not limited to:",
-                intellectual1: "Source code and algorithms",
-                intellectual2: "User interfaces and graphics",
-                intellectual3: "Trademarks and logos",
-                intellectual4: "Content and documentation",
-                license: "are the exclusive property of WalletWise or its licensors. We grant you a limited, non-exclusive, and revocable license to use the application in accordance with these terms.",
-                liability1: "WalletWise is provided \"as is\" and \"as available\". To the fullest extent permitted by law, we disclaim all warranties, express or implied, including but not limited to, implied warranties of merchantability, fitness for a particular purpose, and non-infringement.",
-                liability2: "We do not guarantee that:",
-                liability3: "The application will meet all your needs",
-                liability4: "The use of the application will be uninterrupted, timely, secure, or error-free",
-                liability5: "The results obtained from using the application will be accurate or reliable",
-                advice: "WalletWise is a financial management tool and does not constitute personalized financial advice. We recommend consulting a qualified financial advisor for personalized advice.",
-                changes1: "We may update these terms of use from time to time. We will notify you of major changes through a notification in the application or by email. By continuing to use WalletWise after these changes, you agree to be bound by the updated terms.",
-                changes2: "We encourage you to regularly check this page to be aware of any potential changes. The date of the last update is indicated at the top of this document.",
-                law1: "These terms are governed by French law. Any dispute related to these terms of use will be subject to the exclusive jurisdiction of French courts.",
-                law2: "In case of dispute, the parties commit to seeking an amicable solution before any legal action. If a dispute is not resolved amicably, it will be submitted to the competent courts of Paris, France.",
-                law3: "If a provision of these terms is found to be invalid or unenforceable, that provision will be limited or removed to the minimum extent required, and the remaining provisions will remain fully in force.",
-                contact: "For any questions or concerns regarding these terms of use, do not hesitate to contact us:",
-                "email-label": "Email:",
-                "address-label": "Address:",
-                address: "123 Rue de la Finance, 75000 Paris, France",
-                "hours-label": "Opening hours:",
-                hours: "Monday to Friday, 9am to 6pm (Paris time)",
-                response: "We commit to responding to all requests within 48 business hours."
-            },
-            spanish: {
-                title: "Términos de Uso de WalletWise",
-                "last-updated": "Última actualización: 15 de octubre de 2025",
-                welcome: "Bienvenido a WalletWise, su aplicación de gestión financiera personal. Al utilizar nuestros servicios, acepta estos términos de uso. Por favor, léalos detenidamente.",
-                acceptance: "Al utilizar la aplicación WalletWise, acepta estos términos de uso. Si no está de acuerdo con estos términos, por favor no utilice nuestra aplicación.",
-                description: "WalletWise es una aplicación completa de gestión financiera personal que le permite:",
-                feature1: "Seguir sus gastos e ingresos en tiempo real",
-                feature2: "Crear y gestionar presupuestos personalizados",
-                feature3: "Analizar sus hábitos de consumo mediante gráficos detallados",
-                feature4: "Recibir consejos personalizados para optimizar sus finanzas",
-                feature5: "Establecer objetivos de ahorro y seguir su progreso",
-                feature6: "Categorizar sus transacciones para una mejor comprensión de sus gastos",
-                account: "Para acceder a todas las funciones de WalletWise, debe crear una cuenta. Al crear una cuenta, acepta:",
-                account1: "Proporcionar información precisa y actualizada",
-                account2: "Mantener la confidencialidad de sus credenciales de inicio de sesión",
-                account3: "Ser responsable de todas las actividades realizadas desde su cuenta",
-                account4: "Informarnos inmediatamente sobre cualquier uso no autorizado de su cuenta",
-                security: "Por razones de seguridad, le recomendamos utilizar una contraseña segura y nunca compartirla con terceros.",
-                privacy: "Al utilizar WalletWise, nos autoriza a procesar sus datos de acuerdo con nuestra Política de Privacidad. Esto incluye:",
-                privacy1: "Almacenamiento seguro de sus datos financieros",
-                privacy2: "Uso de sus datos para proporcionar y mejorar nuestros servicios",
-                privacy3: "La posibilidad de exportar sus datos en cualquier momento",
-                privacy4: "Medidas de seguridad avanzadas para proteger su información",
-                "privacy-note": "Nunca vendemos sus datos personales o financieros a terceros. Para obtener más información, consulte nuestra <a href='politique_confidentialite.html' style='color: #3498db; text-decoration: none; font-weight: 500;'>Política de Privacidad</a>.",
-                usage: "Al utilizar WalletWise, se compromete a:",
-                usage1: "Utilizar la aplicación únicamente para fines legales y de acuerdo con estos términos",
-                usage2: "No intentar acceder a cuentas o sistemas sin autorización",
-                usage3: "No utilizar la aplicación para actividades fraudulentas o ilegales",
-                usage4: "No intentar dañar, desactivar o sobrecargar nuestros servicios",
-                usage5: "No extraer o recopilar datos de la aplicación con fines comerciales",
-                suspension: "Nos reservamos el derecho de suspender o cancelar su cuenta en caso de violación de estos términos de uso.",
-                intellectual: "Todos los derechos de propiedad intelectual relacionados con WalletWise, incluidos pero no limitados a:",
-                intellectual1: "Código fuente y algoritmos",
-                intellectual2: "Interfaces de usuario y gráficos",
-                intellectual3: "Marcas y logotipos",
-                intellectual4: "Contenido y documentación",
-                license: "son propiedad exclusiva de WalletWise o sus licenciantes. Le otorgamos una licencia limitada, no exclusiva y revocable para utilizar la aplicación de acuerdo con estos términos.",
-                liability1: "WalletWise se proporciona \"tal cual\" y \"según disponibilidad\". En la máxima medida permitida por la ley, rechazamos todas las garantías, expresas o implícitas, incluidas pero no limitadas a, las garantías implícitas de comerciabilidad, idoneidad para un propósito particular y no infracción.",
-                liability2: "No garantizamos que:",
-                liability3: "La aplicación satisfaga todas sus necesidades",
-                liability4: "El uso de la aplicación sea ininterrumpido, oportuno, seguro o libre de errores",
-                liability5: "Los resultados obtenidos del uso de la aplicación sean precisos o confiables",
-                advice: "WalletWise es una herramienta de gestión financiera y no constituye asesoramiento financiero personalizado. Le recomendamos consultar a un asesor financiero calificado para obtener consejos personalizados.",
-                changes1: "Podemos actualizar estos términos de uso de vez en cuando. Le informaremos sobre cambios importantes mediante una notificación en la aplicación o por correo electrónico. Al continuar utilizando WalletWise después de estos cambios, acepta estar sujeto a los términos actualizados.",
-                changes2: "Le recomendamos consultar esta página regularmente para conocer cualquier posible modificación. La fecha de la última actualización se indica en la parte superior de este documento.",
-                law1: "Estos términos se rigen por las leyes francesas. Cualquier disputa relacionada con estos términos de uso estará sujeta a la jurisdicción exclusiva de los tribunales franceses.",
-                law2: "En caso de disputa, las partes se comprometen a buscar una solución amistosa antes de cualquier acción legal. Si una disputa no se resuelve amistosamente, se someterá a los tribunales competentes de París, Francia.",
-                law3: "Si una disposición de estos términos se considera inválida o inaplicable, dicha disposición se limitará o eliminará en la medida mínima requerida, y las disposiciones restantes permanecerán plenamente vigentes.",
-                contact: "Para cualquier pregunta o inquietud sobre estos términos de uso, no dude en contactarnos:",
-                "email-label": "Correo electrónico:",
-                "address-label": "Dirección:",
-                address: "123 Rue de la Finance, 75000 París, Francia",
-                "hours-label": "Horario de atención:",
-                hours: "De lunes a viernes, de 9:00 a 18:00 (hora de París)",
-                response: "Nos comprometemos a responder a todas las solicitudes dentro de las 48 horas hábiles."
-            }
-        };
-
-        // Fonction pour changer la langue
-        function changeLanguage(lang) {
-            // Mettre à jour les boutons actifs
-            document.getElementById('kirundiBtn').classList.remove('active');
-            document.getElementById('frenchBtn').classList.remove('active');
-            document.getElementById('englishBtn').classList.remove('active');
-            document.getElementById('spanishBtn').classList.remove('active');
-            document.getElementById(lang + 'Btn').classList.add('active');
-            
-            // Mettre à jour le contenu
-            const content = translations[lang];
-            for (const key in content) {
-                const element = document.getElementById(key);
-                if (element) {
-                    if (key === 'privacy-note') {
-                        element.innerHTML = content[key];
-                    } else {
-                        element.textContent = content[key];
-                    }
-                }
-            }
-            
-            // Mettre à jour la langue de la page
-            document.documentElement.lang = lang === 'french' ? 'fr' : 
-                                          lang === 'english' ? 'en' : 
-                                          lang === 'spanish' ? 'es' : 'rn';
-        }
-
-        // Initialiser avec le français
-        document.addEventListener('DOMContentLoaded', function() {
-            changeLanguage('french');
-        });
-    </script>
+    <script src="conditions_utilisation_translation.js"></script>
+    <script src="conditions_utilisation_script.js"></script>
 </body>
 </html>
