@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de confidentialité - WalletWise</title>
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2ecc71;
+            --text-color: #2c3e50;
+            --light-text: #7f8c8d;
+            --background: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-radius: 12px;
+            --box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 25px;
+            color: var(--text-color);
+            background-color: var(--background);
+            font-size: 16px;
+        }
+        
+        .container {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+        
+        h1 {
+            color: var(--text-color);
+            text-align: center;
+            margin: 0 0 30px 0;
+            font-weight: 700;
+            font-size: 2.2em;
+            position: relative;
+            padding-bottom: 20px;
+        }
+        
+        h1:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            border-radius: 2px;
+        }
+        
+        h2 {
+            color: var(--text-color);
+            margin: 40px 0 20px 0;
+            font-weight: 600;
+            position: relative;
+            padding-left: 15px;
+            font-size: 1.5em;
+        }
+        
+        h2:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background: var(--primary-color);
+            border-radius: 3px;
+        }
+        
+        h3 {
+            color: var(--text-color);
+            margin: 30px 0 15px 0;
+            font-weight: 600;
+            font-size: 1.2em;
+        }
+        
+        p, li {
+            color: #555;
+            margin-bottom: 15px;
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+        
+        .highlight {
+            background-color: rgba(52, 152, 219, 0.08);
+            border-left: 4px solid var(--primary-color);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .last-updated {
+            text-align: right;
+            font-style: italic;
+            color: var(--light-text);
+            margin: -15px 0 30px;
+            font-size: 0.9em;
+        }
+        
+        .info-box {
+            background-color: #f0f8ff;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+            border: 1px solid #d1e7ff;
+        }
+        
+        .contact-info {
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95em;
+        }
+        
+        .data-table th, .data-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .data-table th {
+            background-color: #f5f7fa;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+        
+        .data-table tr:hover {
+            background-color: #f9f9f9;
+        }
+        
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        
+        a:hover {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 15px;
+            }
+            
+            .container {
+                padding: 25px 20px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+                padding-bottom: 15px;
+            }
+            
+            h2 {
+                font-size: 1.4em;
+                margin: 35px 0 15px 0;
+            }
+            
+            .data-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+        
+        @media print {
+            body {
+                background: white;
+                color: black;
+                padding: 0;
+                font-size: 12pt;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 0;
+            }
+            
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <h1>Politique de confidentialité de WalletWise</h1>
+    <div class="last-updated">Dernière mise à jour : 15 octobre 2025</div>
+
+    <div class="highlight">
+        <p>Chez WalletWise, nous comprenons l'importance de la confidentialité de vos données financières. Cette politique détaille comment nous collectons, utilisons, protégeons et partageons vos informations lorsque vous utilisez notre application de gestion financière personnelle.</p>
+        <p>En utilisant WalletWise, vous nous confiez des informations importantes. Nous nous engageons à protéger et à respecter votre vie privée conformément au Règlement Général sur la Protection des Données (RGPD) et aux lois applicables en matière de protection des données.</p>
+    </div>
+
+    <h2>1. Données que nous collectons</h2>
+    
+    <div class="info-box">
+        <p>Nous collectons uniquement les données nécessaires pour fournir et améliorer nos services. Voici les types de données que nous pouvons collecter :</p>
+    </div>
+    
+    <h3>1.1 Données que vous nous fournissez</h3>
+    <ul>
+        <li><strong>Informations de compte</strong> : nom, adresse e-mail, mot de passe (haché), photo de profil</li>
+        <li><strong>Informations de profil</strong> : numéro de téléphone, date de naissance, devise préférée</li>
+        <li><strong>Données financières</strong> : transactions, catégories de dépenses, budgets, objectifs d'épargne</li>
+        <li><strong>Préférences</strong> : paramètres de l'application, alertes personnalisées</li>
+    </ul>
+    
+    <h3>1.2 Données collectées automatiquement</h3>
+    <ul>
+        <li><strong>Données d'utilisation</strong> : fonctionnalités utilisées, pages consultées, durée des sessions</li>
+        <li><strong>Données techniques</strong> : type d'appareil, système d'exploitation, version de l'application, identifiants uniques</li>
+        <li><strong>Données de localisation</strong> : uniquement si vous activez cette fonctionnalité pour des services personnalisés</li>
+    </ul>
+    
+    <h3>1.3 Données provenant de tiers</h3>
+    <p>Avec votre autorisation, nous pouvons recevoir des informations de la part de :</p>
+    <ul>
+        <li>Institutions financières (via des connexions sécurisées)</li>
+        <li>Services d'authentification tiers (comme Google Sign-In)</li>
+        <li>Outils d'analyse et de marketing</li>
+    </ul>
+
+    <h2>2. Comment nous utilisons vos données</h2>
+    
+    <p>Nous utilisons vos données pour les finalités suivantes :</p>
+    
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>Finalité</th>
+                <th>Données utilisées</th>
+                <th>Base légale</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Fournir et maintenir nos services</td>
+                <td>Données de compte, données financières</td>
+                <td>Exécution du contrat</td>
+            </tr>
+            <tr>
+                <td>Personnaliser votre expérience</td>
+                <td>Préférences, historique d'utilisation</td>
+                <td>Intérêt légitime</td>
+            </tr>
+            <tr>
+                <td>Améliorer nos services</td>
+                <td>Données d'utilisation, commentaires</td>
+                <td>Intérêt légitime</td>
+            </tr>
+            <tr>
+                <td>Communication</td>
+                <td>Coordonnées, préférences</td>
+                <td>Consentement/Intérêt légitime</td>
+            </tr>
+            <tr>
+                <td>Sécurité et prévention de la fraude</td>
+                <td>Données de connexion, activité</td>
+                <td>Obligation légale/Intérêt légitime</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <div class="highlight">
+        <p><strong>Important :</strong> Nous ne vendons jamais vos données personnelles ou financières à des tiers à des fins de marketing. Vos données financières sont cryptées et stockées de manière sécurisée.</p>
+    </div>
+
+    <h2>3. Partage de vos données</h2>
+    
+    <p>Nous nous engageons à protéger vos données et à ne les partager qu'en cas de nécessité, comme décrit ci-dessous :</p>
+    
+    <h3>3.1 Fournisseurs de services</h3>
+    <p>Nous collaborons avec des fournisseurs de services de confiance qui nous aident à fournir nos services, notamment :</p>
+    <ul>
+        <li>Hébergement et infrastructure technique</li>
+        <li>Analyse des données et statistiques</li>
+        <li>Support client</li>
+        <li>Services de paiement (le cas échéant)</li>
+    </ul>
+    
+    <p>Tous nos fournisseurs sont soigneusement sélectionnés et tenus par des accords de confidentialité stricts.</p>
+    
+    <h3>3.2 Conformité légale</h3>
+    <p>Nous pouvons être amenés à partager vos données :</p>
+    <ul>
+        <li>Pour nous conformer à des obligations légales ou réglementaires</li>
+        <li>Pour protéger nos droits, notre vie privée, notre sécurité ou nos biens</li>
+        <li>En cas de restructuration, fusion ou vente d'actifs</li>
+    </ul>
+    
+    <h3>3.3 Avec votre consentement</h3>
+    <p>Nous ne partagerons vos données avec des tiers pour des finalités non décrites dans cette politique sans votre consentement explicite.</p>
+    
+    <div class="highlight">
+        <p><strong>Transferts internationaux :</strong> Vos données peuvent être transférées et traitées dans des pays autres que le vôtre. Nous veillons à ce que ces transferts soient conformes au RGPD et protégés par des garanties appropriées.</p>
+    </div>
+
+    <h2>4. Sécurité des données</h2>
+    
+    <p>La sécurité de vos données est notre priorité absolue. Nous avons mis en place des mesures de sécurité avancées pour protéger vos informations :</p>
+    
+    <h3>4.1 Mesures techniques</h3>
+    <ul>
+        <li><strong>Chiffrement</strong> : Toutes les données sont chiffrées en transit (TLS 1.2+) et au repos (AES-256)</li>
+        <li><strong>Authentification</strong> : Authentification à deux facteurs disponible pour une sécurité renforcée</li>
+        <li><strong>Protection contre les intrusions</strong> : Surveillance 24/7 et détection des activités suspectes</li>
+        <li><strong>Sauvegardes</strong> : Sauvegardes régulières et sécurisées de vos données</li>
+    </ul>
+    
+    <h3>4.2 Mesures organisationnelles</h3>
+    <ul>
+        <li>Accès restreint aux données sensibles</li>
+        <li>Formation à la sécurité pour tous les employés</li>
+        <li>Audits de sécurité réguliers</li>
+        <li>Plan de réponse aux incidents de sécurité</li>
+    </ul>
+    
+    <div class="highlight">
+        <p><strong>Votre rôle dans la sécurité :</strong> Nous vous recommandons de choisir un mot de passe fort, de ne pas partager vos identifiants et de vous déconnecter après chaque utilisation sur des appareils partagés.</p>
+    </div>
+    
+    <p>En cas d'incident de sécurité affectant vos données, nous vous en informerons conformément aux exigences légales.</p>
+
+    <h2>5. Vos droits en matière de protection des données</h2>
+    
+    <p>En vertu du RGPD et des lois applicables, vous disposez des droits suivants concernant vos données personnelles :</p>
+    
+    <div class="info-box">
+        <h3>5.1 Droit d'accès</h3>
+        <p>Vous pouvez demander une copie de vos données personnelles que nous détenons.</p>
+        
+        <h3>5.2 Droit de rectification</h3>
+        <p>Vous pouvez demander la correction de données inexactes ou incomplètes.</p>
+        
+        <h3>5.3 Droit à l'effacement ("droit à l'oubli")</h3>
+        <p>Dans certains cas, vous pouvez demander la suppression de vos données personnelles.</p>
+        
+        <h3>5.4 Droit à la limitation du traitement</h3>
+        <p>Vous pouvez demander de limiter la façon dont nous utilisons vos données.</p>
+        
+        <h3>5.5 Droit à la portabilité</h3>
+        <p>Vous pouvez recevoir vos données dans un format structuré et les transmettre à un autre responsable de traitement.</p>
+        
+        <h3>5.6 Droit d'opposition</h3>
+        <p>Vous pouvez vous opposer au traitement de vos données à des fins de marketing direct ou pour des raisons liées à votre situation particulière.</p>
+        
+        <h3>5.7 Droit de retirer votre consentement</h3>
+        <p>Lorsque le traitement est basé sur votre consentement, vous pouvez le retirer à tout moment.</p>
+    </div>
+    
+    <h3>Comment exercer vos droits</h3>
+    <p>Pour exercer l'un de ces droits, veuillez nous contacter à l'adresse indiquée à la section "Nous contacter". Nous répondrons à votre demande dans les meilleurs délais et au plus tard dans un délai d'un mois à compter de la réception de votre demande.</p>
+    
+    <div class="highlight">
+        <p><strong>Vérification d'identité :</strong> Pour des raisons de sécurité, nous pouvons vous demander une pièce d'identité avant de traiter votre demande.</p>
+    </div>
+    
+    <p>Si vous n'êtes pas satisfait de notre réponse, vous avez le droit de déposer une plainte auprès de l'autorité de contrôle compétente (CNIL en France).</p>
+
+    <h2>6. Conservation des données</h2>
+    
+    <p>Nous ne conservons vos données personnelles que pendant la durée nécessaire aux finalités pour lesquelles elles ont été collectées, conformément à nos obligations légales et à nos besoins opérationnels :</p>
+    
+    <h3>6.1 Durées de conservation</h3>
+    <ul>
+        <li><strong>Données de compte :</strong> Tant que votre compte est actif et jusqu'à 3 ans après votre dernière connexion</li>
+        <li><strong>Données financières :</strong> 10 ans à des fins de conformité fiscale (obligation légale)</li>
+        <li><strong>Données de connexion :</strong> 12 mois à des fins de sécurité</li>
+        <li><strong>Données de support client :</strong> 5 ans après la fermeture de votre demande</li>
+    </ul>
+    
+    <h3>6.2 Suppression des données</h3>
+    <p>À l'expiration des délais de conservation :</p>
+    <ul>
+        <li>Vos données sont anonymisées ou supprimées de manière sécurisée</li>
+        <li>Les sauvegardes sont conservées pendant une durée limitée supplémentaire pour des raisons techniques</li>
+    </ul>
+    
+    <div class="highlight">
+        <p><strong>Suppression de compte :</strong> Lorsque vous supprimez votre compte, vos données personnelles sont supprimées de nos systèmes actifs dans un délai de 30 jours. Certaines données peuvent être conservées plus longtemps pour des raisons légales ou de sécurité.</p>
+    </div>
+
+    <h2>7. Cookies et technologies de suivi</h2>
+    
+    <p>Notre application et notre site web utilisent des cookies et des technologies similaires pour améliorer votre expérience, analyser l'utilisation de nos services et personnaliser le contenu.</p>
+    
+    <h3>7.1 Types de cookies utilisés</h3>
+    <ul>
+        <li><strong>Cookies essentiels :</strong> Nécessaires au bon fonctionnement de l'application</li>
+        <li><strong>Cookies de préférences :</strong> Pour mémoriser vos paramètres</li>
+        <li><strong>Cookies analytiques :</strong> Pour comprendre comment les utilisateurs interagissent avec notre service</li>
+        <li><strong>Cookies de marketing :</strong> Pour vous montrer des publicités pertinentes (uniquement avec votre consentement)</li>
+    </ul>
+    
+    <h3>7.2 Gestion des cookies</h3>
+    <p>Vous pouvez contrôler et gérer les cookies via les paramètres de votre navigateur ou appareil. Cependant, la désactivation de certains cookies peut affecter le fonctionnement de notre service.</p>
+    
+    <div class="highlight">
+        <p><strong>Consentement :</strong> Nous affichons une bannière de consentement aux cookies lors de votre première visite pour vous permettre de faire vos choix en toute connaissance de cause.</p>
+    </div>
+
+    <h2>8. Modifications de cette politique</h2>
+    
+    <p>Nous pouvons être amenés à mettre à jour cette politique de confidentialité pour refléter les évolutions de nos pratiques ou les changements légaux. Les modifications prendront effet dès leur publication sur cette page.</p>
+    
+    <h3>8.1 Notification des modifications</h3>
+    <p>En cas de modification importante de cette politique, nous vous en informerons par :</p>
+    <ul>
+        <li>Une notification dans l'application</li>
+        <li>Un e-mail (si vous êtes abonné à nos communications)</li>
+        <li>La mise à jour de la date en haut de ce document</li>
+    </ul>
+    
+    <h3>8.2 Acceptation des modifications</h3>
+    <p>En continuant à utiliser WalletWise après la publication des modifications, vous acceptez la politique révisée. Si vous n'acceptez pas les modifications, vous devez cesser d'utiliser nos services et fermer votre compte.</p>
+    
+    <div class="highlight">
+        <p><strong>Historique des modifications :</strong> Vous pouvez demander l'historique des modifications de cette politique en nous contactant à l'adresse indiquée ci-dessous.</p>
+    </div>
+
+    <h2>9. Nous contacter</h2>
+    
+    <p>Si vous avez des questions, des préoccupations ou des demandes concernant cette politique de confidentialité ou la protection de vos données, n'hésitez pas à nous contacter :</p>
+    
+    <div class="contact-info">
+        <h3>Délégué à la protection des données (DPO)</h3>
+        <p><strong>Email :</strong> <a href="mailto:dpo@walletwise.com">dpo@walletwise.com</a></p>
+        <p><strong>Adresse :</strong> 123 Rue de la Finance, 75000 Paris, France</p>
+        <p><strong>Téléphone :</strong> +33 1 23 45 67 89</p>
+        <p><strong>Heures d'ouverture :</strong> Du lundi au vendredi, de 9h à 18h (heure de Paris)</p>
+    </div>
+    
+    <p>Nous nous engageons à répondre à toutes les demandes dans un délai d'un mois. Si votre demande est complexe ou si nous recevons un nombre important de demandes, ce délai peut être prolongé de deux mois supplémentaires. Dans ce cas, nous vous en informerons.</p>
+
+    <h2>10. Réclamation auprès de l'autorité de contrôle</h2>
+    
+    <p>Si vous n'êtes pas satisfait de notre réponse ou de la façon dont nous traitons vos données personnelles, vous avez le droit de déposer une réclamation auprès de l'autorité de contrôle compétente :</p>
+    
+    <div class="contact-info">
+        <h3>Commission Nationale de l'Informatique et des Libertés (CNIL)</h3>
+        <p><strong>Adresse :</strong> 3 Place de Fontenoy, TSA 80715, 75334 PARIS CEDEX 07, France</p>
+        <p><strong>Téléphone :</strong> 01 53 73 22 22</p>
+        <p><strong>Site web :</strong> <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">www.cnil.fr</a></p>
+        <p><strong>Formulaire de plainte en ligne :</strong> <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener noreferrer">https://www.cnil.fr/fr/plaintes</a></p>
+    </div>
+    
+    <p>Nous vous encourageons à nous contacter en premier lieu pour toute préoccupation concernant la protection de vos données, afin que nous puissions tenter de résoudre le problème à l'amiable.</p>
+    </div>
+    
+    <footer style="text-align: center; margin: 40px 0 20px; color: #7f8c8d; font-size: 0.9em;">
+        <p>© 2025 WalletWise. Tous droits réservés.</p>
+        <p>
+            <a href="conditions_utilisation.html" style="color: #3498db; margin: 0 10px;">Conditions d'utilisation</a> | 
+            <a href="politique_confidentialite.html" style="color: #3498db; margin: 0 10px;">Politique de confidentialité</a>
+        </p>
+    </footer>
+</body>
+</html>
